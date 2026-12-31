@@ -21,7 +21,7 @@
 <link rel="preload" href="img/team-wide.webp" as="image" media="(max-width:999px)" fetchpriority="high">
 <link rel="preload" href="img/team-tall.webp" as="image" media="(min-width:1000px)" fetchpriority="high">
 <script>/* Opening A is the default. Add ?v=switch to the ad link for opening B (people switching providers). */
-(function(d){d.className='js';if(/[?&]v=switch(&|$)/.test(location.search))d.setAttribute('data-v','b')})(document.documentElement)</script>
+(function(d){d.classList.add('js');if(/[?&]v=switch(&|$)/.test(location.search))d.setAttribute('data-v','b')})(document.documentElement)</script>
 <style>@font-face{font-family:"Playfair Display";src:url(fonts/playfair.woff2) format("woff2");font-weight:400 500;font-display:swap}
 @font-face{font-family:"DM Sans";src:url(fonts/dmsans.woff2) format("woff2");font-weight:400 700;font-display:swap}
 :root{--k:#0a0b0a;--k2:#141511;--cream:#f5f1e8;--ink:#171712;--gold:#c0963f;--gold-lt:#d8b365;--gold-dk:#7d5c17;--md:#c4beb0;--ml:#565247;--ld:rgba(245,241,232,.18);--ll:rgba(23,23,18,.18);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,sans-serif;--g:max(20px,env(safe-area-inset-left,0px));color-scheme:dark}
