@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Project 180 | Physician-Led GLP-1 Program in Southlake, TX</title>
-<meta name="description" content="Project 180 is a physician-led, 180-day GLP-1 program in Southlake, TX. Monthly visits, body composition scans, red light, and a planned Sustain Plan. Claim your Day 1 Free: consult, labs, body scan, and first injection.">
+<meta name="description" content="Project 180 is a physician-led, 180-day GLP-1 program in Southlake, TX. Monthly visits, body composition scans, and red light, from $249 a month at every dose. Your first consult and body scan are free.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0A0B0A">
 <meta property="og:title" content="Project 180 | Magnolia Functional Wellness">
-<meta property="og:description" content="Lose the weight. Keep your muscle. Keep the results. Day 1 Free in Southlake: consult, labs, body scan, and first injection.">
+<meta property="og:description" content="Lose the weight. Keep your muscle. Keep the results. Your first consult and body scan in Southlake are free.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -18,9 +18,6 @@
    PAGE CONFIG: staff edit these values only
    ===================================================================== */
 window.P180 = {
-  // At 0 the page switches to standard pricing ($299 / $399) automatically.
-  FOUNDING_SPOTS_LEFT: 50,
-
   // GHL calendars: the ID after /widget/booking/ in each GHL embed code.
   // In-clinic is the default (the Day 1 Free visit happens in person); telehealth is the fallback link.
   GHL_CALENDAR_ID: "dd0f36J1tGJA6tfVUcOu",            // In-clinic
@@ -435,9 +432,18 @@ footer .fine{font-size:.78rem;max-width:44em;margin:40px 0 0;padding-top:24px;bo
 .findus p{margin:0;font-size:.95rem;line-height:1.55;color:var(--soft)}
 .findus b{display:block;font-size:.66rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
 
-/* Standard-tier swap (FOUNDING_SPOTS_LEFT = 0) */
-body.tier-standard .founding-only{display:none!important}
-body:not(.tier-standard) .standard-only{display:none!important}
+
+/* ---- Current offer (Dec 31, 2026) ---- */
+.d1-note small{display:block;margin-top:6px;font-size:.85rem;color:var(--muted)}
+.dose td{vertical-align:middle}
+.dose td:first-child span{display:block;font-size:.85rem;color:var(--muted)}
+.dose th:nth-child(2),.dose td:nth-child(2){text-align:center;padding:0 12px}
+.dose td:nth-child(2){font-family:var(--serif);font-size:2rem;color:var(--gold)}
+.src{margin:18px 0 0;font-size:.8rem;line-height:1.6;color:var(--muted);max-width:52em}
+.choices.one{grid-template-columns:1fr!important}
+.choices.one em{color:var(--gold)}
+.promise-inner p.small b{color:#fff;font-weight:500}
+.promise-inner p.small + p.small{margin-top:-8px}
 </style>
 
 </head>
@@ -464,9 +470,9 @@ body:not(.tier-standard) .standard-only{display:none!important}
       <div>
         <p class="hero-sub">Project 180 is a physician-led, 180-day GLP-1 program in Southlake, built for people who want it done right, not just done cheap.</p>
         <div class="hero-cta">
-          <p class="hero-offer"><b>Day 1 Free:</b> your consult, labs, body scan, and first injection are on us.</p>
+          <p class="hero-offer"><b>Day 1 Free:</b> your consult and body scan, plus your first dose and Lipo-B shot if they're right for you.</p>
           <a class="btn btn-block js-book" href="#book">Claim my Day 1 Free<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-          <p class="hero-trust">No card required. Start the same day. Weekly in-clinic injections available if you'd rather we handle it.</p>
+          <p class="hero-trust">No card required. No minimum term. Weekly in-clinic injections available if you'd rather we handle it.</p>
         </div>
         <div class="doc">
           <span class="avs" aria-hidden="true"><img src="img/abdullah-sm.webp" alt="" width="160" height="160"><img src="img/bowen-sm.webp" alt="" width="160" height="160"></span>
@@ -475,8 +481,7 @@ body:not(.tier-standard) .standard-only{display:none!important}
       </div>
     </div>
     <div class="hero-foot">
-      <span class="founding-only">Founding member pricing · <strong><span class="js-spots">50</span> of 50 spots left</strong></span>
-      <span class="standard-only">Physician-led · Southlake, TX</span>
+      <span><strong>From $249 a month</strong> · same price at every dose</span>
       <span class="scroll-cue">Scroll</span>
     </div>
   </div>
@@ -491,12 +496,12 @@ body:not(.tier-standard) .standard-only{display:none!important}
     <p class="label"><b>Day 1</b> Your first visit</p>
     <h2 id="d1h" class="rv-up">Day 1 is <em>on us.</em></h2>
     <ul class="d1 rv-up">
-      <li><span class="free">Free</span><h3>Physician-led consult</h3></li>
-      <li><span class="free">Free</span><h3>Metabolic labs</h3></li>
+      <li><span class="free">Free</span><h3>Your consult</h3></li>
       <li><span class="free">Free</span><h3>Body composition scan</h3></li>
-      <li><span class="free">Free</span><h3>First GLP-1 injection</h3></li>
+      <li><span class="free">Free</span><h3>First GLP-1 dose*</h3></li>
+      <li><span class="free">Free</span><h3>Lipo-B injection*</h3></li>
     </ul>
-    <p class="d1-note">All the same day. No deposit, no card, and no charge.</p>
+    <p class="d1-note">No deposit, no card, and no enrollment needed.<small>*Given when your clinician decides they're right for you.</small></p>
     <a class="btn btn-block js-book d1-btn" href="#book">Claim my Day 1 Free<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
@@ -527,13 +532,13 @@ body:not(.tier-standard) .standard-only{display:none!important}
       <article class="fc" role="listitem"><span class="n" aria-hidden="true">01</span><h3>Physician-Guided Dosing</h3><p>Dr. Abdullah and Rachael Bowen, FNP-C, set and adjust your dose based on your labs, scans, and how you feel.</p></article>
       <article class="fc" role="listitem"><span class="n" aria-hidden="true">02</span><h3>Monthly Visit</h3><p>An in-person visit with your provider every month, not just a message check-in.</p></article>
       <article class="fc" role="listitem"><span class="n" aria-hidden="true">03</span><h3>Monthly Body Composition Scan</h3><p>See fat going down and muscle holding, every month.</p></article>
-      <article class="fc" role="listitem"><span class="n" aria-hidden="true">04</span><h3>Metabolic Lab Panel</h3><p>In-house labs at the start and every 6 months.</p></article>
+      <article class="fc" role="listitem"><span class="n" aria-hidden="true">04</span><h3>Metabolic Lab Panel</h3><p>Drawn in-house in your first week as a member, then again at six months.</p></article>
       <article class="fc" role="listitem"><span class="n" aria-hidden="true">05</span><h3>Monthly Red Light Session</h3><p>A session in our FDA-cleared full-body red light bed every month, included.</p></article>
-      <article class="fc" role="listitem"><span class="n" aria-hidden="true">06</span><h3>Monthly Lipo-B Shot</h3><p>The classic lipotropic injection, included every month.</p></article>
+      <article class="fc" role="listitem"><span class="n" aria-hidden="true">06</span><h3>Monthly Lipo-B Shot</h3><p>A lipotropic injection every month, when it's right for you.</p></article>
       <article class="fc" role="listitem"><span class="n" aria-hidden="true">07</span><h3>Muscle Protection Plan</h3><p>Protein targets and a strength routine inside the Olina app, so you lose fat, not muscle.</p></article>
-      <article class="fc" role="listitem"><span class="n" aria-hidden="true">08</span><h3>Side-Effect Support</h3><p>A real clinical team for nausea, constipation, and plateaus, with anti-nausea medication included when needed.</p></article>
-      <article class="fc" role="listitem"><span class="n" aria-hidden="true">09</span><h3>Sustain Plan</h3><p>A planned taper and maintenance program so results last after the medication.</p></article>
-      <article class="fc promise" role="listitem"><span class="n" aria-hidden="true">10</span><h3>The 180 Promise</h3><p>Follow the program for 180 days. If you haven't lost at least 5% of your starting body weight, you get your money back or we keep treating you free until you do.</p></article>
+      <article class="fc" role="listitem"><span class="n" aria-hidden="true">08</span><h3>Side-Effect Support</h3><p>A real clinical team for nausea, constipation, and plateaus, with no extra charge when your dose changes.</p></article>
+      <article class="fc" role="listitem"><span class="n" aria-hidden="true">09</span><h3>Maintenance Planning</h3><p>A plan for keeping your progress, whether you stay on medication or not.</p></article>
+      <article class="fc promise" role="listitem"><span class="n" aria-hidden="true">10</span><h3>The 180 Promise</h3><p>Follow the program for 180 days. If you qualify and haven't lost at least 5% of your starting body weight, your care is free until you do.</p></article>
     </div>
     <p class="swipe" aria-hidden="true"><span>10 things included</span><span>Swipe</span></p>
   </div>
@@ -661,27 +666,17 @@ body:not(.tier-standard) .standard-only{display:none!important}
 <section class="alt">
   <div class="wrap">
     <div class="cols">
-      <div><p class="label"><b>07</b> Value</p></div>
+      <div><p class="label"><b>07</b> Your price</p></div>
       <div>
-        <h2 class="rv-up">Over $600 in care <em>every month</em></h2>
-        <table class="ledger">
-          <thead><tr><th scope="col">Included every month</th><th scope="col">At local clinics</th></tr></thead>
+        <h2 class="rv-up">Your dose may change. <em>Your price won't.</em></h2>
+        <table class="ledger dose">
+          <thead><tr><th scope="col">What a higher dose adds</th><th scope="col">Us</th><th scope="col">Others</th></tr></thead>
           <tbody>
-            <tr class="med"><td>GLP-1 medication program</td><td><span>$259 semaglutide</span><span>$499 tirzepatide</span></td></tr>
-            <tr><td>Monthly in-person provider visit</td><td>$165</td></tr>
-            <tr><td>Monthly body composition scan</td><td>$40</td></tr>
-            <tr><td>Full-body red light session</td><td>$75</td></tr>
-            <tr><td>Lipo-B injection</td><td>$45</td></tr>
-            <tr><td>Lab panel twice a year, averaged monthly</td><td>$25</td></tr>
-            <tr class="inc"><td>Side-effect support and anti-nausea medication</td><td>Included</td></tr>
-            <tr class="inc"><td>Olina app: tracking, meal plans, workouts</td><td>Included</td></tr>
-            <tr class="total"><td>Total monthly value</td><td><span>$609 semaglutide</span><span>$849 tirzepatide</span></td></tr>
+            <tr><td>Semaglutide<span>0.25 mg to 1 mg weekly</span></td><td>$0</td><td>$50 to $140</td></tr>
+            <tr><td>Tirzepatide<span>2.5 mg to 10 mg weekly</span></td><td>$0</td><td>$75 to $200</td></tr>
           </tbody>
         </table>
-        <div class="verdict">
-          <p class="v founding-only" style="margin:0"><strong style="font-weight:400">Founding members pay <em>$249.</em></strong></p>
-          <p class="v standard-only" style="margin:0"><strong style="font-weight:400">Members pay <em>$299.</em></strong></p>
-        </div>
+        <p class="src">Others: published standard rates for four weekly doses at four Dallas-Fort Worth clinics, checked December 31, 2026. Services vary, and a clinic with a lower starting price can still cost less overall. This isn't a dosing schedule or a savings estimate.</p>
       </div>
     </div>
   </div>
@@ -692,21 +687,20 @@ body:not(.tier-standard) .standard-only{display:none!important}
     <div class="cols">
       <div><p class="label"><b>08</b> Membership</p></div>
       <div>
-        <h2 class="rv-up founding-only">Founding member <em>pricing</em></h2>
-        <h2 class="rv-up standard-only">Project 180 <em>pricing</em></h2>
+        <h2 class="rv-up">One price, <em>every dose</em></h2>
       </div>
     </div>
     <div class="tiers2 rv-up">
       <article class="t2">
         <span class="k">Project 180</span>
         <h3>Semaglutide</h3>
-        <div class="amt"><span class="founding-only">$249</span><span class="standard-only">$299</span></div>
+        <div class="amt">$249</div>
         <span class="per">per month</span>
       </article>
       <article class="t2 pop">
         <span class="k gold">Most popular</span>
         <h3>Tirzepatide</h3>
-        <div class="amt"><span class="founding-only">$349</span><span class="standard-only">$399</span></div>
+        <div class="amt">$349</div>
         <span class="per">per month</span>
       </article>
     </div>
@@ -717,17 +711,17 @@ body:not(.tier-standard) .standard-only{display:none!important}
         <li>Monthly provider visit</li>
         <li>Monthly body composition scan</li>
         <li>Monthly full-body red light session</li>
-        <li>Monthly Lipo-B injection</li>
-        <li>Metabolic labs at the start and every 6 months</li>
-        <li>Side-effect support and anti-nausea medication</li>
-        <li>Olina app: tracking, meal plans, workouts</li>
-        <li>Sustain Plan</li>
+        <li>Monthly Lipo-B injection, when clinically appropriate</li>
+        <li>Baseline and six-month labs</li>
+        <li>Side-effect support</li>
+        <li>Olina Premium: lessons, meal tracking, and workouts</li>
+        <li>Maintenance planning</li>
         <li class="pr">The 180 Promise</li>
       </ul>
     </div>
     <div class="fine-row">
-      <p class="founding-only">Founding member pricing is locked in for as long as you stay, for our first 50 members only. <strong><span class="js-spots">50</span> spots left.</strong></p>
-      <p>HSA/FSA, CareCredit, and Cherry accepted.</p>
+      <p>Your first payment is due when you enroll, then it renews monthly. <strong>No minimum term.</strong> Cancel any time before your next payment processes.</p>
+      <p>HSA and FSA cards, CareCredit, and Cherry accepted.</p>
       <a class="btn js-book" href="#book">Claim my Day 1 Free<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
@@ -737,24 +731,24 @@ body:not(.tier-standard) .standard-only{display:none!important}
   <div class="ghost" aria-hidden="true">180</div>
   <div class="wrap promise-inner">
     <img class="flower" src="img/mfw-flower.webp" alt="" width="160" height="160" loading="lazy">
-    <p class="label"><b>09</b> Our guarantee</p>
+    <p class="label"><b>09</b> Our safety net</p>
     <h2 class="rv-up">The 180 <em>Promise</em></h2>
-    <p class="body rv-up">Do the program for 180 days. If you've lost less than 5% of your starting body weight, you choose:</p>
-    <div class="choices rv-up">
-      <div class="c">a full refund of your program fees,</div>
-      <span class="or">or</span>
-      <div class="c">we keep treating you free until you get there.</div>
+    <p class="body rv-up">Do the program for 180 days. If you qualify and haven't lost at least 5% of your starting body weight:</p>
+    <div class="choices one rv-up">
+      <div class="c">Your care is free until you do, <em>including your prescribed medication.</em></div>
     </div>
-    <p class="body small rv-up">And if you stall along the way, we adjust your dose, plan, or support right away at no extra charge.</p>
+    <p class="body small rv-up">Then we keep going, toward the goal you set with your clinician.</p>
+    <p class="body small rv-up"><b>For new patients who have never taken a <span style="white-space:nowrap">GLP-1</span>,</b> with a starting BMI of 30 or higher.</p>
     <button class="tlink" type="button" aria-expanded="false" aria-controls="promise-terms" id="terms-btn">See full terms</button>
-        <div class="terms" id="promise-terms" hidden>
+    <div class="terms" id="promise-terms" hidden>
       <ol>
-        <li>For new Project 180 members with a starting BMI of 30 or above; not available to returning patients.</li>
-        <li>Baseline labs within 7 days of joining.</li>
-        <li>At least 5 of 6 monthly in-clinic visits and scans.</li>
-        <li>Medication taken as prescribed.</li>
-        <li>Weight logged in the Olina app at least 20 of 26 weeks.</li>
-        <li>Claims are made during month 7.</li>
+        <li>You're new to GLP-1 medication and haven't taken one before.</li>
+        <li>You're a new Project 180 member, not a returning patient, with a starting BMI of 30 or higher.</li>
+        <li>Your baseline labs are done within seven days of joining.</li>
+        <li>You complete at least five of six monthly visits and scans.</li>
+        <li>You take your medication as prescribed.</li>
+        <li>You log your weight in Olina for at least 20 of 26 weeks.</li>
+        <li>You make your request during month seven.</li>
       </ol>
     </div>
   </div>
@@ -768,8 +762,8 @@ body:not(.tier-standard) .standard-only{display:none!important}
     </div>
     <ol class="steps">
       <li class="rv-up"><div class="n" aria-hidden="true">1</div><div><h3>Claim your Day 1 Free.</h3><p>Takes 30 seconds online.</p></div></li>
-      <li class="rv-up"><div class="n" aria-hidden="true">2</div><div><h3>Meet your provider, get labs and a scan.</h3><p>See exactly where you stand.</p></div></li>
-      <li class="rv-up"><div class="n" aria-hidden="true">3</div><div><h3>Get your first injection free.</h3><p>Same day, before you leave.</p></div></li>
+      <li class="rv-up"><div class="n" aria-hidden="true">2</div><div><h3>Meet your provider and get scanned.</h3><p>See exactly where you stand.</p></div></li>
+      <li class="rv-up"><div class="n" aria-hidden="true">3</div><div><h3>Get your first dose free.</h3><p>Same day, if it's right for you.</p></div></li>
       <li class="rv-up"><div class="n" aria-hidden="true">4</div><div><h3>Day 1 of 180.</h3><p>Monthly visits, scans, red light, and support the whole way.</p></div></li>
     </ol>
   </div>
@@ -783,19 +777,19 @@ body:not(.tier-standard) .standard-only{display:none!important}
     </div>
     <div class="faq" id="faq">
       <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa1" id="fq1">What medications do you use?<span class="pm" aria-hidden="true"></span></button></h3>
-        <div class="faq-a" id="fa1" role="region" aria-labelledby="fq1" hidden><p>We use compounded semaglutide and compounded tirzepatide, prescribed and managed by our medical team.</p></div></div>
+        <div class="faq-a" id="fa1" role="region" aria-labelledby="fq1" hidden><p>We use compounded semaglutide and compounded tirzepatide, prescribed and managed by our medical team. Compounded medications are not FDA-approved.</p></div></div>
       <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa2" id="fq2">Which one is right for me?<span class="pm" aria-hidden="true"></span></button></h3>
         <div class="faq-a" id="fa2" role="region" aria-labelledby="fq2" hidden><p>Your provider recommends based on your goals and history. Tirzepatide has produced more weight loss in head-to-head research, and it's what we recommend for most patients.</p></div></div>
       <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa3" id="fq3">Do I have to give myself injections?<span class="pm" aria-hidden="true"></span></button></h3>
         <div class="faq-a" id="fa3" role="region" aria-labelledby="fq3" hidden><p>No. You can come in weekly and we'll give your injection in the clinic.</p></div></div>
       <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa4" id="fq4">How fast can I start?<span class="pm" aria-hidden="true"></span></button></h3>
-        <div class="faq-a" id="fa4" role="region" aria-labelledby="fq4" hidden><p>The same day. Your Day 1 visit includes your consult, labs, scan, and first injection, free.</p></div></div>
+        <div class="faq-a" id="fa4" role="region" aria-labelledby="fq4" hidden><p>It can be the same day. Your consult and scan are free, and so are your first dose and Lipo-B shot if your clinician decides they're right for you. Labs come in your first week as a member.</p></div></div>
       <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa5" id="fq5">What if I've already tried a GLP-1 online?<span class="pm" aria-hidden="true"></span></button></h3>
-        <div class="faq-a" id="fa5" role="region" aria-labelledby="fq5" hidden><p>That's who we see most. We'll review what happened and build a plan that fixes it.</p></div></div>
+        <div class="faq-a" id="fa5" role="region" aria-labelledby="fq5" hidden><p>That's who we see most. We'll review what happened and build a plan around it. The 180 Promise is only for people who have never taken a GLP-1, so it wouldn't apply to you.</p></div></div>
       <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa6" id="fq6">What happens when I stop?<span class="pm" aria-hidden="true"></span></button></h3>
-        <div class="faq-a" id="fa6" role="region" aria-labelledby="fq6" hidden><p>Every Project 180 plan includes a Sustain Plan, a planned taper and maintenance program so the results last.</p></div></div>
+        <div class="faq-a" id="fa6" role="region" aria-labelledby="fq6" hidden><p>You don't have to stop. Staying on long term is a sound choice for many people. If you want to come off, we plan it with you and keep watching your scans.</p></div></div>
       <div class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="fa7" id="fq7">How do I pay?<span class="pm" aria-hidden="true"></span></button></h3>
-        <div class="faq-a" id="fa7" role="region" aria-labelledby="fq7" hidden><p>HSA/FSA, CareCredit, and Cherry are accepted.</p></div></div>
+        <div class="faq-a" id="fa7" role="region" aria-labelledby="fq7" hidden><p>You don't need a card to book. Your first payment is due when you enroll, then it renews monthly with no minimum term. We accept HSA and FSA cards, CareCredit, and Cherry.</p></div></div>
     </div>
   </div>
 </section>
@@ -805,7 +799,7 @@ body:not(.tier-standard) .standard-only{display:none!important}
     <div class="book-head">
       <p class="label" style="justify-content:center"><b>12</b> Begin</p>
       <h2 class="rv-up">Your first step is <em>free.</em></h2>
-      <p class="lede">Meet your provider, get your labs and scan, and leave with your first injection, all free.</p>
+      <p class="lede">Meet your provider, get your scan, and see where you stand. If it's right for you, leave with your first dose.</p>
     </div>
     <div class="book-frame">
       <div class="bar"><span id="cal-label">Day 1 Free visit · <b>In clinic</b></span><span>Southlake, TX</span></div>
@@ -834,7 +828,7 @@ body:not(.tier-standard) .standard-only{display:none!important}
       <nav aria-label="Legal">
         <a href="#">Privacy Policy</a>        <a href="#">Terms</a>      </nav>
     </div>
-    <p class="fine">Medications are compounded and prescribed only when medically appropriate. Individual results vary.</p>
+    <p class="fine">Medications are compounded and prescribed only when medically appropriate. Compounded medications are not FDA-approved. Individual results vary.</p>
     <p>Draft for feedback. Not a live offer.</p>
   </div>
 </footer>
@@ -852,10 +846,11 @@ body:not(.tier-standard) .standard-only{display:none!important}
   if (!C.RESULTS_READY) document.getElementById('results').hidden = true;
   if (!C.PROVIDER_VIDEO_READY) document.querySelectorAll('.film').forEach(function(el){ el.hidden = true; });
 
-  /* ---- Founding counter + tier swap ---- */
-  var spots = Math.max(0, parseInt(C.FOUNDING_SPOTS_LEFT, 10) || 0);
-  document.querySelectorAll('.js-spots').forEach(function(el){ el.textContent = spots; });
-  if (spots === 0) document.body.classList.add('tier-standard');
+  /* ---- Number the visible sections in order (hidden ones don't leave a gap) ---- */
+  var n = 0;
+  document.querySelectorAll('.label b').forEach(function(b){
+    if (/^\d\d$/.test(b.textContent) && !b.closest('[hidden]')) b.textContent = ('0' + (++n)).slice(-2);
+  });
 
   /* ---- UTMs: keep the landing query string for the calendar and lead attribution ---- */
   var qs = location.search;
